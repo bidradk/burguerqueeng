@@ -1,0 +1,36 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-top: 50px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+body{
+  background: url('assets/bk.jpg') no-repeat center center fixed;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.card {
+    background-color: rgb(105, 63, 41);
+    box-shadow: 0px 0px 20px rgb(62, 37, 23);
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.card-geral{
+     background-color: rgb(163, 113, 72);
+    box-shadow: 0px 0px 20px rgba(0,0,0,0.5);
+    padding: 2px 50px;
+    border-radius: 10px;
+    width: 350px;
+    margin:auto;
+    text-align: center;
+    backdrop-filter: blur(100px);
+
+}
+h1 {
+  color: #ff3c00;
+}
+

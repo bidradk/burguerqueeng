@@ -1,0 +1,16 @@
+div{
+    margin: 15px 0;
+}
+
+select{
+    width: 220px;
+    padding: 8px;
+    border-radius: 8px;
+    cursor: pointer;
+    border: 1px solid #ccc;
+    transition: 0.3;
+}
+
+select:hover {
+    border-color: #ff3c00;
+}
